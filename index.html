@@ -1,115 +1,52 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Explore international scholarships, study abroad guidance, remote work resources, AI tools and practical online earning guides.">
-<meta name="theme-color" content="#102a43">
-<title>Global Opportunities Hub | Study, Work & Grow</title>
-<style>
-:root{--navy:#102a43;--blue:#176b87;--teal:#2a9d8f;--ink:#243b53;--muted:#627d98;--paper:#f5f8fb;--white:#fff;--line:#d9e2ec}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
-header{background:linear-gradient(120deg,#102a43,#176b87);color:white;padding:18px max(5%,calc((100% - 1120px)/2))}
-nav{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.brand{font-weight:800;font-size:1.2rem;letter-spacing:.2px}.navlinks{display:flex;gap:16px;flex-wrap:wrap}.navlinks a{color:white;text-decoration:none;font-size:.92rem}.navlinks a:hover{text-decoration:underline}
-.hero{max-width:1120px;margin:auto;padding:64px 5% 72px;color:white}.hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.12;max-width:760px;margin:0 0 18px}.hero p{font-size:1.1rem;max-width:680px;color:#e5f2f7}.btn{display:inline-block;background:#f4a261;color:#172b3a;padding:12px 19px;border-radius:9px;text-decoration:none;font-weight:700;margin-top:12px}
-main{max-width:1120px;margin:auto;padding:36px 5% 70px}.intro{text-align:center;max-width:720px;margin:0 auto 30px}.intro h2{color:var(--navy);font-size:2rem;margin-bottom:8px}.muted{color:var(--muted)}
-.search{display:flex;gap:10px;max-width:650px;margin:22px auto 34px}.search input{flex:1;min-width:0;padding:13px 15px;border:1px solid var(--line);border-radius:9px;font-size:1rem}.search button{border:0;background:var(--navy);color:white;padding:0 18px;border-radius:9px;font-weight:700;cursor:pointer}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card{background:white;border:1px solid var(--line);border-radius:15px;padding:22px;box-shadow:0 5px 18px #102a430c}.emoji{font-size:1.8rem}.card h3{margin:8px 0;color:var(--navy)}.card p{color:var(--muted);margin-top:5px}.card a,.resource a{color:var(--blue);font-weight:700;text-decoration:none}.card a:hover,.resource a:hover{text-decoration:underline}
-.section{margin-top:58px;scroll-margin-top:20px}.section h2{color:var(--navy);font-size:1.8rem}.resource{background:white;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:12px 0}.resource h3{margin:0 0 5px;color:var(--navy)}.tag{display:inline-block;background:#e6f4f1;color:#17685f;border-radius:20px;padding:3px 10px;font-size:.78rem;font-weight:700;margin-bottom:8px}
-.note{background:#fff7e8;border-left:4px solid #f4a261;padding:14px 17px;border-radius:8px;color:#654b27;margin:20px 0}.newsletter{background:#e8f2f7;padding:26px;border-radius:15px;margin-top:48px}.newsletter form{display:flex;gap:10px;flex-wrap:wrap}.newsletter input{flex:1;min-width:190px;padding:12px;border:1px solid var(--line);border-radius:8px}.newsletter button{background:var(--navy);color:white;border:0;border-radius:8px;padding:12px 18px;font-weight:700}
-footer{background:var(--navy);color:#dce8ef;padding:30px 5%;text-align:center}footer a{color:#fff}
-.hidden{display:none}
-@media(max-width:600px){.hero{padding-top:45px}.navlinks{gap:10px}.search{flex-direction:column}.search button{padding:12px}}
-</style>
-  <meta name="google-site-verification" content="KZzx49BFUOBE4EBuE31Vu2CzF-owssMSu1Tz0Eu9kt8" />
-</head>
-<body>
-<header>
-<nav>
-  <div class="brand">🌍 Global Opportunities Hub</div>
-  <div class="navlinks">
-    <a href="#scholarships">Scholarships</a><a href="#study">Study Abroad</a><a href="#jobs">Remote Jobs</a><a href="#ai">AI Tools</a><a href="#earning">Online Earning</a>
-  </div>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global Opportunities Hub | Scholarships, Study Abroad & Remote Work</title><meta name="description" content="Practical guides to scholarships, studying abroad, remote jobs and useful AI tools.">
+<link rel="stylesheet" href="/global-opportunities-hub/assets/style.css">
+</head><body><header>
+<nav class="wrap">
+<a class="brand" href="/global-opportunities-hub/">🌍 Global Opportunities Hub</a>
+<div class="navlinks">
+<a href="/global-opportunities-hub/">Home</a>
+<a href="/global-opportunities-hub/#scholarships">Scholarships</a>
+<a href="/global-opportunities-hub/#study">Study Abroad</a>
+<a href="/global-opportunities-hub/#jobs">Remote Jobs</a>
+<a href="/global-opportunities-hub/#ai">AI Tools</a>
+<a href="/global-opportunities-hub/about.html">About</a>
+<a href="/global-opportunities-hub/contact.html">Contact</a>
+</div>
 </nav>
-<section class="hero">
-  <h1>Find opportunities. Build your future.</h1>
-  <p>Practical guides to international scholarships, studying abroad, remote work, useful AI tools and responsible online earning — all in one place.</p>
-  <a class="btn" href="#explore">Explore opportunities ↓</a>
-</section>
-</header>
-<main>
-<section id="explore">
-  <div class="intro"><h2>Explore your next opportunity</h2><p class="muted">Start with a topic that matches your goals. Always confirm deadlines, eligibility and terms on the official provider's website.</p></div>
-  <div class="search"><input id="searchInput" type="search" placeholder="Search scholarships, jobs, AI tools..."><button onclick="searchCards()">Search</button></div>
-  <div class="grid" id="topicGrid">
-    <article class="card" data-search="scholarships funding fully funded international"><div class="emoji">🎓</div><h3>Scholarships</h3><p>Learn how to find funding, check eligibility and prepare strong applications.</p><a href="#scholarships">Explore guides →</a></article>
-    <article class="card" data-search="study abroad universities visa admission"><div class="emoji">✈️</div><h3>Study Abroad</h3><p>Understand admissions, documents, language requirements and student visas.</p><a href="#study">Explore guides →</a></article>
-    <article class="card" data-search="remote jobs work from home career"><div class="emoji">💻</div><h3>Remote Jobs</h3><p>Find legitimate job-search channels and learn how to avoid recruitment scams.</p><a href="#jobs">Explore guides →</a></article>
-    <article class="card" data-search="artificial intelligence ai tools productivity"><div class="emoji">🤖</div><h3>AI Tools</h3><p>Discover tools for writing, research, design, learning and productivity.</p><a href="#ai">Explore guides →</a></article>
-    <article class="card" data-search="online earning freelancing content writing"><div class="emoji">💡</div><h3>Online Earning</h3><p>Explore skill-based income ideas and realistic ways to start with low cost.</p><a href="#earning">Explore guides →</a></article>
-  </div>
-</section>
-
-<section class="section" id="scholarships">
-<h2>🎓 Scholarships & Funding</h2>
-<p class="muted">A simple starting point for researching international study funding.</p>
-<div class="resource"><span class="tag">Official resource</span><h3>DAAD — Germany</h3><p>Search scholarship opportunities and study information for international students.</p><a href="https://www.daad.de/en/" target="_blank" rel="noopener">Visit DAAD →</a></div>
-<div class="resource"><span class="tag">Official resource</span><h3>Erasmus Mundus — Europe</h3><p>Explore joint master's programmes and scholarship information.</p><a href="https://erasmus-plus.ec.europa.eu/" target="_blank" rel="noopener">Visit Erasmus+ →</a></div>
-<div class="resource"><span class="tag">Official resource</span><h3>Türkiye Scholarships</h3><p>Check current programmes, eligibility criteria and application announcements.</p><a href="https://www.turkiyeburslari.gov.tr/" target="_blank" rel="noopener">Visit Türkiye Scholarships →</a></div>
-<div class="resource"><span class="tag">Official resource</span><h3>Study in Korea</h3><p>Find official information about Korean universities and government scholarship routes.</p><a href="https://www.studyinkorea.go.kr/" target="_blank" rel="noopener">Visit Study in Korea →</a></div>
-</section>
-
-<section class="section" id="study">
-<h2>✈️ Study Abroad Guides</h2>
-<div class="resource"><h3>Documents to prepare</h3><p>Common documents include academic transcripts, degree certificates, passport, CV, motivation letter and recommendation letters. Requirements vary by university and programme.</p></div>
-<div class="resource"><h3>How to compare universities</h3><p>Check the exact programme title, teaching language, tuition fees, scholarship availability, application deadline and whether the qualification meets your goals.</p></div>
-<div class="resource"><h3>Student visa preparation</h3><p>Use the destination country's official immigration website for current financial evidence, insurance, accommodation and visa requirements. Never rely only on social-media posts.</p></div>
-</section>
-
-<section class="section" id="jobs">
-<h2>💻 Remote Jobs</h2>
-<div class="resource"><span class="tag">Job-search platform</span><h3>LinkedIn Jobs</h3><p>Search remote roles and verify the employer, job description and application domain.</p><a href="https://www.linkedin.com/jobs/" target="_blank" rel="noopener">Search LinkedIn Jobs →</a></div>
-<div class="resource"><span class="tag">Job-search platform</span><h3>We Work Remotely</h3><p>Browse remote opportunities across different professional categories.</p><a href="https://weworkremotely.com/" target="_blank" rel="noopener">Browse remote jobs →</a></div>
-<div class="resource"><span class="tag">Job-search platform</span><h3>Remote OK</h3><p>Explore remote job listings and check each employer's location and hiring conditions.</p><a href="https://remoteok.com/" target="_blank" rel="noopener">Browse Remote OK →</a></div>
-<div class="note"><strong>Scam warning:</strong> A genuine employer should not ask you to pay a registration fee, buy a job offer or share banking passwords/one-time codes to get hired.</div>
-</section>
-
-<section class="section" id="ai">
-<h2>🤖 Useful AI Tools</h2>
-<div class="resource"><h3>ChatGPT</h3><p>Support for brainstorming, learning, drafting and problem-solving. Verify important facts and citations.</p><a href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT →</a></div>
-<div class="resource"><h3>Canva</h3><p>Create presentations, social-media graphics, posters and visual content.</p><a href="https://www.canva.com/" target="_blank" rel="noopener">Open Canva →</a></div>
-<div class="resource"><h3>LanguageTool</h3><p>Check grammar, spelling and writing style.</p><a href="https://languagetool.org/" target="_blank" rel="noopener">Open LanguageTool →</a></div>
-</section>
-
-<section class="section" id="earning">
-<h2>💡 Online Earning & Freelancing</h2>
-<div class="resource"><span class="tag">Freelance marketplace</span><h3>Fiverr</h3><p>Offer clearly defined services such as writing, voice-over, translation or design. Read platform fees and payout rules before starting.</p><a href="https://www.fiverr.com/" target="_blank" rel="noopener">Visit Fiverr →</a></div>
-<div class="resource"><span class="tag">Freelance marketplace</span><h3>Upwork</h3><p>Build a focused profile, apply to suitable projects and communicate through the platform's approved channels.</p><a href="https://www.upwork.com/" target="_blank" rel="noopener">Visit Upwork →</a></div>
-<div class="resource"><span class="tag">Website monetization</span><h3>Google AdSense</h3><p>Publish original, useful content and review the programme's eligibility and policy requirements before applying.</p><a href="https://adsense.google.com/" target="_blank" rel="noopener">AdSense information →</a></div>
-<div class="note"><strong>Important:</strong> This site does not guarantee scholarships, jobs, visas or income. Platform availability, fees, payment methods and eligibility can change. Confirm details with the official provider.</div>
-</section>
-
-<section class="newsletter">
-<h2>Stay updated</h2>
-<p>Want to receive new guides? This sample form is a design placeholder and does not collect or store email addresses yet.</p>
-<form onsubmit="event.preventDefault();alert('This demo form is not connected yet. Add an email service before publishing.');"><input type="email" placeholder="Your email address" aria-label="Your email address" required><button type="submit">Subscribe</button></form>
-</section>
+</header><main class="wrap">
+<section class="hero"><div class="eyebrow">Learn · Explore · Grow</div><h1>Find opportunities. Build your future.</h1><p>Practical, safety-first guides to scholarships, studying abroad, remote work and useful AI tools. Start with clear information and verify important details with official providers.</p><a class="btn" href="#guides">Explore our guides</a></section>
+<section><div class="eyebrow">Explore topics</div><h2>Make your next move with confidence</h2><div class="grid">
+<div class="card"><div>🎓</div><h3>Scholarships</h3><p>Research funding, eligibility and application preparation.</p><a href="/global-opportunities-hub/articles/fully-funded-scholarships.html">Read scholarship guide →</a></div>
+<div class="card"><div>✈️</div><h3>Study Abroad</h3><p>Compare programmes, admissions, budgets and official requirements.</p><a href="/global-opportunities-hub/articles/study-in-germany.html">Study in Germany guide →</a></div>
+<div class="card"><div>💻</div><h3>Remote Jobs</h3><p>Find roles that fit your skills and recognize recruitment scams.</p><a href="/global-opportunities-hub/articles/legitimate-remote-jobs.html">Remote job guide →</a></div>
+<div class="card"><div>🤖</div><h3>AI Tools</h3><p>Use digital tools to support learning, writing and productivity.</p><a href="/global-opportunities-hub/articles/free-ai-tools-for-students.html">AI tools guide →</a></div>
+</div></section>
+<section id="guides"><div class="eyebrow">Read and learn</div><h2>Latest practical guides</h2><div class="article-list"><article class="article"><span class="tag">Guide</span><h2><a href="/global-opportunities-hub/articles/fully-funded-scholarships.html">How to Find Fully Funded Scholarships: A Practical Guide</a></h2><p class="muted">A step-by-step guide to researching scholarship opportunities, checking eligibility and preparing a strong application.</p><a href="/global-opportunities-hub/articles/fully-funded-scholarships.html">Read guide →</a></article><article class="article"><span class="tag">Guide</span><h2><a href="/global-opportunities-hub/articles/study-in-germany.html">How to Research Study Opportunities in Germany</a></h2><p class="muted">A practical overview of researching German universities, programmes, costs and official requirements.</p><a href="/global-opportunities-hub/articles/study-in-germany.html">Read guide →</a></article><article class="article"><span class="tag">Guide</span><h2><a href="/global-opportunities-hub/articles/turkiye-scholarships-guide.html">How to Research Türkiye Scholarships</a></h2><p class="muted">A guide to checking official Türkiye Scholarships information and preparing an application.</p><a href="/global-opportunities-hub/articles/turkiye-scholarships-guide.html">Read guide →</a></article><article class="article"><span class="tag">Guide</span><h2><a href="/global-opportunities-hub/articles/legitimate-remote-jobs.html">How to Find Legitimate Remote Jobs</a></h2><p class="muted">A safety-first guide to searching for remote work, checking employers and avoiding common recruitment scams.</p><a href="/global-opportunities-hub/articles/legitimate-remote-jobs.html">Read guide →</a></article><article class="article"><span class="tag">Guide</span><h2><a href="/global-opportunities-hub/articles/free-ai-tools-for-students.html">Useful Free AI Tools for Students: How to Use Them Responsibly</a></h2><p class="muted">A student-focused introduction to AI tools for planning, writing, research and design, with practical verification advice.</p><a href="/global-opportunities-hub/articles/free-ai-tools-for-students.html">Read guide →</a></article></div></section>
+<section id="scholarships"><h2>Official scholarship starting points</h2><div class="grid">
+<div class="card"><h3>DAAD — Germany</h3><p>Study and scholarship information for international students.</p><a href="https://www.daad.de/en/" rel="noopener">Official DAAD website →</a></div>
+<div class="card"><h3>Erasmus+</h3><p>Information about European education and exchange opportunities.</p><a href="https://erasmus-plus.ec.europa.eu/" rel="noopener">Official Erasmus+ website →</a></div>
+<div class="card"><h3>Türkiye Scholarships</h3><p>Current programme announcements and application details.</p><a href="https://www.turkiyeburslari.gov.tr/" rel="noopener">Official programme website →</a></div>
+<div class="card"><h3>Study in Korea</h3><p>Official information about studying in South Korea.</p><a href="https://www.studyinkorea.go.kr/" rel="noopener">Official Study in Korea →</a></div>
+</div></section>
+<section id="jobs"><h2>Remote work resources</h2><div class="grid">
+<div class="card"><h3>LinkedIn Jobs</h3><p>Search roles and verify each employer and listing.</p><a href="https://www.linkedin.com/jobs/" rel="noopener">Search jobs →</a></div>
+<div class="card"><h3>We Work Remotely</h3><p>Browse remote opportunities by category.</p><a href="https://weworkremotely.com/" rel="noopener">Browse jobs →</a></div>
+<div class="card"><h3>Remote OK</h3><p>Explore remote listings and confirm hiring conditions.</p><a href="https://remoteok.com/" rel="noopener">Browse roles →</a></div>
+</div></section>
+<section id="ai"><h2>AI and learning tools</h2><div class="grid">
+<div class="card"><h3>ChatGPT</h3><p>Brainstorm, learn and plan; verify important information.</p><a href="https://chatgpt.com/" rel="noopener">Open ChatGPT →</a></div>
+<div class="card"><h3>Canva</h3><p>Create presentations and visual learning materials.</p><a href="https://www.canva.com/" rel="noopener">Open Canva →</a></div>
+<div class="card"><h3>LanguageTool</h3><p>Check grammar and spelling in your writing.</p><a href="https://languagetool.org/" rel="noopener">Open LanguageTool →</a></div>
+</div></section>
+<div class="notice"><strong>Editorial and safety note:</strong> We are an independent educational resource, not a scholarship provider, university, employer or government agency. We do not guarantee admission, visas, jobs or income. Confirm all deadlines, eligibility, costs and requirements on official websites. Never pay an unverified person promising guaranteed selection or employment.</div>
 </main>
-<footer>
+<footer><div class="wrap">
 <p><strong>Global Opportunities Hub</strong></p>
 <p>Learn • Explore • Grow</p>
-<p>Independent educational resource. Always verify information with official sources.</p>
-<p>© <span id="year"></span> Global Opportunities Hub</p>
-</footer>
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-function searchCards(){
- const q=document.getElementById('searchInput').value.toLowerCase().trim();
- document.querySelectorAll('#topicGrid .card').forEach(card=>{
-  card.classList.toggle('hidden',q && !(card.innerText+' '+card.dataset.search).toLowerCase().includes(q));
- });
-}
-document.getElementById('searchInput').addEventListener('input',searchCards);
-</script>
-</body>
-</html>
+<p class="small">Independent educational resource. Always verify deadlines, eligibility, fees and requirements with official providers.</p>
+<p><a href="/global-opportunities-hub/about.html">About</a> · <a href="/global-opportunities-hub/contact.html">Contact</a> · <a href="/global-opportunities-hub/privacy.html">Privacy Policy</a></p>
+<p class="small">© 2026 Global Opportunities Hub</p>
+</div></footer>
+</body></html>
